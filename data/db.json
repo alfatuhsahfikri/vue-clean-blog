@@ -1,0 +1,52 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "Artikel Pertama di Februari",
+      "body": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur labore expedita mollitia perspiciatis!",
+      "tags": [
+        "web",
+        "vue",
+        "node"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Artikel Kedua di Februari",
+      "body": "Id similique iurem repellendus earum debitis enim dolor quibusdam quod modi nisi harum aspernatur dolorem voluptate delectus exercitationem reprehenderit voluptatibus qui quisquam.",
+      "tags": [
+        "js",
+        "html",
+        "css"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Artikel ke tiga",
+      "body": "Isi artikel ke tiga",
+      "tags": [
+        "vue",
+        "firebase"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "Artikel ke empat",
+      "body": "Isi artikel ke empat",
+      "tags": [
+        "Vue3",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "c806",
+      "title": "Create post from clean blog",
+      "body": "Ini adalah Isi dari clean blog yang sudah diintegrasikan kedalam project vue cli",
+      "tags": [
+        "vue3",
+        "Firebase",
+        "Bootstrap4"
+      ]
+    }
+  ]
+}
